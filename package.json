@@ -1,0 +1,5 @@
+{
+  "name": "tzk-downpour-epic2-film", "version": "1.0.0", "private": true,
+  "scripts": {"stills": "node scripts/render.cjs stills", "render": "node scripts/render.cjs full", "studio": "remotion studio src/index.ts"},
+  "dependencies": {"@remotion/cli": "4.0.539", "@remotion/bundler": "4.0.539", "@remotion/renderer": "4.0.539", "react": "19.3.1", "react-dom": "19.3.1", "remotion": "4.0.539"}
+}

@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "path": "src/Film.tsx",
+      "bytes": 5218,
+      "sha256": "aef35e7d51bdd196d19086ce451eb1ddd7e57ace67cb8203ebed2ce28c403148"
+    },
+    {
+      "path": "src/Root.tsx",
+      "bytes": 230,
+      "sha256": "32a4640517444eeb42102927543de65ba5fe2a9a6ceb99514114eea7455ae736"
+    },
+    {
+      "path": "src/World.tsx",
+      "bytes": 14662,
+      "sha256": "2d066798c0887608919fd9424db2061ddf4cca92df522f3b69e69f1984d1899b"
+    },
+    {
+      "path": "src/audio-data.json",
+      "bytes": 74033,
+      "sha256": "333e5018555291bc792a6ba7d38359c942b7633402b06bcfbc6cab346f047012"
+    },
+    {
+      "path": "src/index.ts",
+      "bytes": 88,
+      "sha256": "2e0e358282a1b998a65387c653b97c2bb2eb7aae94cf200fc0b8d919f7be73a6"
+    },
+    {
+      "path": "scripts/chromium-cpu.sh",
+      "bytes": 99,
+      "sha256": "8d07eeb6e0f926b9a73ff44b6cdea0904b384e2359e6534ec19a1f7e194a2f33"
+    },
+    {
+      "path": "scripts/finalize.py",
+      "bytes": 7553,
+      "sha256": "1158f48588361762be58714392a9068cc17d21acdb37baadee38aad3e5d30537"
+    },
+    {
+      "path": "scripts/prepare.py",
+      "bytes": 2409,
+      "sha256": "2b4870876041d17f70c5d3a1128dfeb97be12103e771716d63b2771ae523d641"
+    },
+    {
+      "path": "scripts/render.cjs",
+      "bytes": 3707,
+      "sha256": "09e274d9f945358619474d103413b00447546dd1d52ddc6b2298d108ee539439"
+    },
+    {
+      "path": "public/fonts/DejaVuSans-Bold.ttf",
+      "bytes": 708920,
+      "sha256": "e2ea0660bb4a28bc19d5e8f5e9280e789753bd3c23065e5742d920bae7398dc4"
+    },
+    {
+      "path": "public/fonts/DejaVuSans.ttf",
+      "bytes": 759720,
+      "sha256": "bb01e8ee9284e494256d4d34e8db8613b3a78148721250bfee91a875bccc3481"
+    },
+    {
+      "path": "public/fonts/StormSC.woff2",
+      "bytes": 9812,
+      "sha256": "5120dd83853b8463c90d20125009f486aa2c563a22232757d91a5898032cbc67"
+    },
+    {
+      "path": "public/original-epic2.mp3",
+      "bytes": 3602133,
+      "sha256": "3c65aabe0d740a357791a72aab8160612c2f7767a599dfaa5b1419039a6e66e4"
+    },
+    {
+      "path": "licenses/DejaVu.txt",
+      "bytes": 3859,
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9"
+    },
+    {
+      "path": "licenses/NotoCJK.txt",
+      "bytes": 14712,
+      "sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b"
+    }
+  ],
+  "scope": "source/assets only, excludes outputs and reports"
+}

@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "title": "穿过暴雨 / DOWNPOUR — EPIC II",
+  "renderEnvironment": "Redmi K70, local Droidspaces Kali, Chromium CPU rasterization, Remotion 4.0.539",
+  "output": "/storage/emulated/0/Download/tzk-downpour-epic2-90s-remotion.mp4",
+  "bytes": 48028428,
+  "duration": 90.0,
+  "frames": 2700,
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "videoCodec": "h264",
+  "pixelFormat": "yuv420p",
+  "audioCodec": "aac",
+  "sampleRate": "48000",
+  "channels": 2,
+  "loudness": {
+    "input_i": "-14.83",
+    "input_tp": "-1.04",
+    "input_lra": "4.60",
+    "input_thresh": "-25.14",
+    "output_i": "-14.06",
+    "output_tp": "-1.00",
+    "output_lra": "3.40",
+    "output_thresh": "-24.12",
+    "normalization_type": "dynamic",
+    "target_offset": "0.06"
+  },
+  "audioCorrelationOriginal": 0.9996181224605384,
+  "audioSafetyGainDb": -0.6,
+  "inputSHA256": "3c65aabe0d740a357791a72aab8160612c2f7767a599dfaa5b1419039a6e66e4",
+  "seek1935Hashes": [
+    "a6d7b9690b4fa1396ab40d8345f571bfe5dc1bfb44ee487f9898812ebc4cab31",
+    "a6d7b9690b4fa1396ab40d8345f571bfe5dc1bfb44ee487f9898812ebc4cab31"
+  ],
+  "seekDeterministic": true,
+  "luma": {
+    "min": 11.266,
+    "max": 26.326,
+    "mean": 20.953,
+    "framesBelow3": 0,
+    "framesAbove60": 0
+  },
+  "outputSHA256": "ba7e0b4dee415f5a9c6d1f2578a9eb166b40437a5e89ff7f8f48413e5235be46",
+  "reviewLimitations": [
+    "构图通过实际关键帧生成、OCR、字符画和亮度分布检查；本次工具不直接回传图像像素给模型，未冒充完整视觉品鉴。",
+    "未进行真实扬声器/耳机主观听音；已复测最终AAC响度、峰值与原音轨相关性。",
+    "全片无多采样运动模糊；手机CPU渲染以清晰几何/高对比与节拍剪辑取舍。"
+  ]
+}
